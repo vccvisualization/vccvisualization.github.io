@@ -178,6 +178,11 @@ Prof. Markus Hadwiger
 <td><a href="/teaching/CS380/CS380_fall2026_lecture_22.pdf"  target="_blank">Lecture 22: GPU Texturing, Pt. 3.</a></td>
 </tr>
 
+<tr>
+<td style="width:110px">Nov 30, 2026</td>
+<td><a href="/teaching/CS380/CS380_fall2026_lecture_23.pdf"  target="_blank">Lecture 23: GPU Texturing, Pt. 4.</a></td>
+</tr>
+
 </tbody>
 </table>
 
