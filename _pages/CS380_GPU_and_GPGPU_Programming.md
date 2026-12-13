@@ -193,6 +193,16 @@ Prof. Markus Hadwiger
 <td><a href="/teaching/CS380/CS380_fall2026_lecture_25.pdf"  target="_blank">Lecture 25: GPU Virtual Geometry; Neural Shading.</a></td>
 </tr>
 
+<tr>
+<td style="width:110px">Dec 7, 2026</td>
+<td>Lecture 26: Quiz #2.</td>
+</tr>
+
+<tr>
+<td style="width:110px">Dec 10, 2026</td>
+<td><a href="/teaching/CS380/CS380_fall2026_lecture_27.pdf"  target="_blank">Lecture 27: GPU Tensor Core Programming.</a></td>
+</tr>
+
 </tbody>
 </table>
 
